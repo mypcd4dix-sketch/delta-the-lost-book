@@ -1,0 +1,6 @@
+{
+  "name": "DELTA – THE LOST BOOK",
+  "description": "لعبة مغامرات وأكشن ثنائية الأبعاد من نوع Metroidvania تدور داخل كتاب رياضيات سحري قديم، حيث يواجه ديلتا فساد الحبر لإنقاذ الأرواح واستعادة الدروس المفقودة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
